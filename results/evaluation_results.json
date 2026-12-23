@@ -1,0 +1,11 @@
+{
+    "total_images": 6712,
+    "training_images": 4698,
+    "validation_images": 1007,
+    "testing_images": 1007,
+    "best_epoch": 11,
+    "test_accuracy": 0.8142998814582825,
+    "test_loss": 0.6143729090690613,
+    "correct_predictions": 820,
+    "incorrect_predictions": 187
+}
